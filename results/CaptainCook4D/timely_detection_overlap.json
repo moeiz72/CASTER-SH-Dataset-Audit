@@ -1,0 +1,10 @@
+{
+  "nominal_budget": 0.01,
+  "horizon_s": 60,
+  "RF_Wait_timely": 1,
+  "RF_History_timely": 1,
+  "RF_Dynamic_timely": 1,
+  "wait_history_shared": 1,
+  "distinct_timely_episodes_across_models": 2,
+  "source": "E14B episode_alerts.csv (individual IDs deliberately not distributed)"
+}

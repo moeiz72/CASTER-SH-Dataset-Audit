@@ -1,0 +1,44 @@
+{
+  "source_sha256": "bea38be14dc07fbd77f837efc07ca254d277eda0426ad810a877595637042ebe",
+  "tick_seconds": 15.0,
+  "horizons": [
+    30,
+    60,
+    120
+  ],
+  "budgets": [
+    0.01,
+    0.02,
+    0.05
+  ],
+  "recording_counts": {
+    "eligible": 325,
+    "mapping_excluded": 43,
+    "identity_excluded": 16
+  },
+  "episode_counts": {
+    "negative_start_first": 3304,
+    "not_at_risk": 1092,
+    "ambiguous_competing": 124,
+    "positive_proxy": 107,
+    "right_censored": 34
+  },
+  "landmark_counts": {
+    "negative_start_first": 25179,
+    "ambiguous_competing": 1307,
+    "positive_proxy": 1160,
+    "right_censored": 725
+  },
+  "participants": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "primary": "60-second horizon; 1% validation episode false-alarm budget",
+  "semantics": "Conditional on resolved graph procedural proxy episodes; competing and censored episodes scored separately. Observed action intervals are oracle-quality annotations, not actual streaming sensors. No cognitive ground truth. Bootstrap conditional on fixed out-of-fold scores."
+}

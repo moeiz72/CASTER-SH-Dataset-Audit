@@ -1,0 +1,13 @@
+rule,condition,n,closed,open,unknown,no_reference,open_with_later_completion
+fridge_departure,normal,12,12,0,0,0,0
+fridge_departure,error,12,9,1,1,1,0
+fridge_departure,all,24,21,1,1,1,0
+fridge_milk_placement,normal,12,12,0,0,0,0
+fridge_milk_placement,error,12,8,1,1,2,0
+fridge_milk_placement,all,24,20,1,1,2,0
+stove_first_serving_pour,normal,12,12,0,0,0,0
+stove_first_serving_pour,error,12,6,1,1,4,0
+stove_first_serving_pour,all,24,18,1,1,4,0
+stove_cup_preparation,normal,12,9,2,1,0,2
+stove_cup_preparation,error,12,6,1,1,4,0
+stove_cup_preparation,all,24,15,3,2,4,2

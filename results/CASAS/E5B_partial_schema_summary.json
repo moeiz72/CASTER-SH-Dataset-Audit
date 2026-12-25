@@ -1,0 +1,126 @@
+{
+  "source_md5": "7460f9c19fcaf3b76438022f1038cc43",
+  "annotation_rows": 723,
+  "unique_marker_links": 705,
+  "aggregate_rows": 212,
+  "aggregate_classes": {
+    "omission": 71,
+    "inefficient-action": 125,
+    "irrelevant-action": 9,
+    "substitution": 7
+  },
+  "aggregate_linkage": {
+    "no_exact_match": 185,
+    "unique_code_link": 25,
+    "ambiguous_test_rows": 1,
+    "unique_test_row_but_not_verified_raw_annotation_link": 1
+  },
+  "accepted_events_by_class": {
+    "irrelevant-action": 2,
+    "omission": 5,
+    "inefficient-action": 18
+  },
+  "window_counts": [
+    {
+      "class": "inefficient-action",
+      "window_s": 30,
+      "eligible_events": 5,
+      "recordings": 5,
+      "participants": 5,
+      "without_header_repair": 5
+    },
+    {
+      "class": "inefficient-action",
+      "window_s": 60,
+      "eligible_events": 5,
+      "recordings": 5,
+      "participants": 5,
+      "without_header_repair": 5
+    },
+    {
+      "class": "inefficient-action",
+      "window_s": 120,
+      "eligible_events": 4,
+      "recordings": 4,
+      "participants": 4,
+      "without_header_repair": 4
+    },
+    {
+      "class": "irrelevant-action",
+      "window_s": 30,
+      "eligible_events": 0,
+      "recordings": 0,
+      "participants": 0,
+      "without_header_repair": 0
+    },
+    {
+      "class": "irrelevant-action",
+      "window_s": 60,
+      "eligible_events": 0,
+      "recordings": 0,
+      "participants": 0,
+      "without_header_repair": 0
+    },
+    {
+      "class": "irrelevant-action",
+      "window_s": 120,
+      "eligible_events": 0,
+      "recordings": 0,
+      "participants": 0,
+      "without_header_repair": 0
+    },
+    {
+      "class": "omission",
+      "window_s": 30,
+      "eligible_events": 3,
+      "recordings": 3,
+      "participants": 3,
+      "without_header_repair": 2
+    },
+    {
+      "class": "omission",
+      "window_s": 60,
+      "eligible_events": 3,
+      "recordings": 3,
+      "participants": 3,
+      "without_header_repair": 2
+    },
+    {
+      "class": "omission",
+      "window_s": 120,
+      "eligible_events": 2,
+      "recordings": 2,
+      "participants": 2,
+      "without_header_repair": 1
+    },
+    {
+      "class": "substitution",
+      "window_s": 30,
+      "eligible_events": 0,
+      "recordings": 0,
+      "participants": 0,
+      "without_header_repair": 0
+    },
+    {
+      "class": "substitution",
+      "window_s": 60,
+      "eligible_events": 0,
+      "recordings": 0,
+      "participants": 0,
+      "without_header_repair": 0
+    },
+    {
+      "class": "substitution",
+      "window_s": 120,
+      "eligible_events": 0,
+      "recordings": 0,
+      "participants": 0,
+      "without_header_repair": 0
+    }
+  ],
+  "source_normal_recordings_without_marker": 875,
+  "source_normal_participants_without_marker": 231,
+  "hazard_deadline_available": false,
+  "cognitive_forgetting_verified": false,
+  "interpretation": "Exact feature linkage is reconstruction evidence, not an original direct class/time key. No clinical omission prediction or verified hazard lead time established."
+}

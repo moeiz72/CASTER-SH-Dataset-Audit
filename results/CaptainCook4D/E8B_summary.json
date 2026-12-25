@@ -1,0 +1,146 @@
+{
+  "source_sha256": "bea38be14dc07fbd77f837efc07ca254d277eda0426ad810a877595637042ebe",
+  "graphs": 24,
+  "graph_dags": 24,
+  "all_start_end_connected": 24,
+  "mapping_counts": {
+    "unique": 5568,
+    "ambiguous": 130,
+    "unmatched": 2
+  },
+  "complete_mapping_recordings": 341,
+  "source_normal_complete_mapping_recordings": 148,
+  "source_missing_rows": 285,
+  "status_counts": {
+    "eligible": 164,
+    "no_timed_direct_successor": 76,
+    "recording_mapping_ambiguous_or_unmatched": 40,
+    "repeated_node_ambiguous": 1,
+    "not_untimed_full_skip": 4
+  },
+  "eligible": {
+    "rows": 164,
+    "recordings": 109,
+    "known_person_ids": 8,
+    "unknown_person_rows": 20
+  },
+  "eligible_successor_clean": {
+    "rows": 67,
+    "recordings": 58,
+    "known_person_ids": 8,
+    "unknown_person_rows": 6
+  },
+  "eligible_successor_not_missing": {
+    "rows": 164,
+    "recordings": 109,
+    "known_person_ids": 8,
+    "unknown_person_rows": 20
+  },
+  "eligible_parents_completed": {
+    "rows": 127,
+    "recordings": 95,
+    "known_person_ids": 8,
+    "unknown_person_rows": 14
+  },
+  "earlier_transitive_reference": 24,
+  "source_normal_edge_instances": 2270,
+  "source_normal_edges_no_predecessor_observed": 0,
+  "source_normal_edges_predecessor_not_started": 28,
+  "source_normal_edges_predecessor_not_completed": 117,
+  "source_normal_recordings_with_evaluated_edges": 148,
+  "source_normal_recordings_with_start_violation": 20,
+  "source_normal_recordings_with_completion_violation": 71,
+  "normal_opportunities": 2004,
+  "normal_opportunities_completion_violation": 116,
+  "normal_opportunities_start_violation": 28,
+  "horizons": [
+    {
+      "seconds": 10,
+      "prior": {
+        "rows": 150,
+        "recordings": 103,
+        "known_person_ids": 8,
+        "unknown_person_rows": 16
+      },
+      "ready": {
+        "rows": 97,
+        "recordings": 74,
+        "known_person_ids": 8,
+        "unknown_person_rows": 10
+      },
+      "ready_clean": {
+        "rows": 38,
+        "recordings": 35,
+        "known_person_ids": 8,
+        "unknown_person_rows": 3
+      }
+    },
+    {
+      "seconds": 30,
+      "prior": {
+        "rows": 150,
+        "recordings": 103,
+        "known_person_ids": 8,
+        "unknown_person_rows": 16
+      },
+      "ready": {
+        "rows": 77,
+        "recordings": 63,
+        "known_person_ids": 8,
+        "unknown_person_rows": 6
+      },
+      "ready_clean": {
+        "rows": 30,
+        "recordings": 28,
+        "known_person_ids": 8,
+        "unknown_person_rows": 1
+      }
+    },
+    {
+      "seconds": 60,
+      "prior": {
+        "rows": 147,
+        "recordings": 102,
+        "known_person_ids": 8,
+        "unknown_person_rows": 16
+      },
+      "ready": {
+        "rows": 64,
+        "recordings": 55,
+        "known_person_ids": 8,
+        "unknown_person_rows": 5
+      },
+      "ready_clean": {
+        "rows": 25,
+        "recordings": 23,
+        "known_person_ids": 8,
+        "unknown_person_rows": 1
+      }
+    },
+    {
+      "seconds": 120,
+      "prior": {
+        "rows": 132,
+        "recordings": 93,
+        "known_person_ids": 8,
+        "unknown_person_rows": 15
+      },
+      "ready": {
+        "rows": 40,
+        "recordings": 37,
+        "known_person_ids": 8,
+        "unknown_person_rows": 4
+      },
+      "ready_clean": {
+        "rows": 11,
+        "recordings": 11,
+        "known_person_ids": 5,
+        "unknown_person_rows": 1
+      }
+    }
+  ],
+  "verified_cognitive_omission_onsets": 0,
+  "verified_hazard_deadlines": 0,
+  "model_trained": false,
+  "interpretation": "Retrospective graph-derived procedural proxies only; no measured warning lead time or deployment false-alarm rate."
+}

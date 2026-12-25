@@ -1,0 +1,9 @@
+{
+  "status": "COMPLETE_TABULAR_INSPECTION_PENDING_SEMANTIC_REVIEW",
+  "same_as_E11A": true,
+  "all_required_archives_completely_profiled": true,
+  "verified_omission_references": "not established by structural audit",
+  "verified_cognitive_forgetting": "not assessed",
+  "verified_safety_deadlines": "not assessed",
+  "note": "Column names, numeric patterns, filename IDs and matching row counts are candidates only. Check source documentation and physical-state semantics. The subsets overlap; do not pool their row or participant counts."
+}

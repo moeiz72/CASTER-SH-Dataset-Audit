@@ -1,0 +1,52 @@
+{
+  "source_url": "https://github.com/JCumin/jcumin.github.io/raw/refs/heads/main/orange4home.zip",
+  "source_name": "orange4home.zip",
+  "sha256": "e37c1d78b6623358196f618355c73685e63794da5f340029f4eaac980a7a10a9",
+  "same_archive_hash_as_E3A": true,
+  "archive_member": "orange4home/o4h_all_events.csv",
+  "csv_sha256": "c0149d5a70c2c50a892fdd09bcdda216a35c88cf46b98f2027667a4eb3337a31",
+  "rows": 746767,
+  "matches_E3A_row_count": true,
+  "reversed_source_rows": 0,
+  "days": 20,
+  "distinct_named_streams": 237,
+  "warning": "Timestamp precision and reporting semantics remain assumptions; no overnight carry.",
+  "activity_marker_count": 986,
+  "paired_activity_intervals": 493,
+  "activity_pairing_issue_rows": 0,
+  "activity_overlap_pairs": 0,
+  "primary_episodes": 345,
+  "primary_known_activation": 268,
+  "primary_completed_with_known_activation": 267,
+  "primary_config": {
+    "stove": {
+      "threshold_raw": 100.0,
+      "gap_seconds": 360
+    },
+    "tap_hot": {
+      "threshold_raw": 0.001,
+      "gap_seconds": 360
+    },
+    "tap_cold": {
+      "threshold_raw": 0.001,
+      "gap_seconds": 360
+    },
+    "entrance_door": {
+      "threshold_raw": null,
+      "gap_seconds": null
+    },
+    "fridge": {
+      "threshold_raw": null,
+      "gap_seconds": null
+    }
+  },
+  "horizons_seconds": [
+    30,
+    60,
+    120,
+    300,
+    600,
+    1200
+  ],
+  "verdict": "Physical persistence feasibility only; verified forgetting, onset and hazard deadline not established."
+}

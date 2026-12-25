@@ -1,0 +1,125 @@
+PASS CASAS participants
+PASS CASAS recording_files
+PASS CASAS event_rows
+PASS CASAS positive_rows
+PASS CASAS other_rows
+PASS CASAS positive_participants
+PASS CASAS primary unique_raw_marker_links
+PASS CASAS primary aggregate_unique_links
+PASS CASAS primary accepted_omission_markers
+PASS CASAS primary eligible_60s_marker_windows
+PASS CASAS primary verified_forgetting_onsets
+PASS CASAS supported files
+PASS CASAS sensitivity unique_raw_marker_links
+PASS CASAS sensitivity aggregate_unique_links
+PASS CASAS sensitivity accepted_omission_markers
+PASS CASAS sensitivity eligible_60s_marker_windows
+PASS CASAS sensitivity verified_forgetting_onsets
+PASS CASAS supported files
+PASS CASAS recall identity
+PASS CASAS FPR identity
+PASS CASAS recall all_row_order_history
+PASS CASAS FPR all_row_order_history
+PASS CASAS cluster interval count
+PASS CASAS bootstrap identity/recall
+PASS CASAS bootstrap identity/fpr
+PASS CASAS bootstrap identity/average_precision
+PASS CASAS bootstrap all_row_order_history/recall
+PASS CASAS bootstrap all_row_order_history/fpr
+PASS CASAS bootstrap all_row_order_history/average_precision
+PASS CASAS bootstrap history_minus_identity/recall
+PASS CASAS bootstrap history_minus_identity/fpr
+PASS CASAS bootstrap history_minus_identity/average_precision
+PASS Orange4Home activities
+PASS Orange4Home episodes
+PASS Orange4Home pulses
+PASS Orange4Home cooking groups
+PASS CaptainCook4D source_missing_rows
+PASS CaptainCook4D source_normal_edge_instances
+PASS CaptainCook4D source_normal_edges_predecessor_not_completed
+PASS CaptainCook4D graph references
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_Dynamic 0.01
+PASS CaptainCook4D FPR RF_Dynamic 0.01
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_Dynamic 0.02
+PASS CaptainCook4D FPR RF_Dynamic 0.02
+PASS CaptainCook4D 2% false positives RF_Dynamic
+PASS CaptainCook4D 2% true positives RF_Dynamic
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_Dynamic 0.05
+PASS CaptainCook4D FPR RF_Dynamic 0.05
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_Full 0.01
+PASS CaptainCook4D FPR RF_Full 0.01
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_Full 0.02
+PASS CaptainCook4D FPR RF_Full 0.02
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_Full 0.05
+PASS CaptainCook4D FPR RF_Full 0.05
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_History 0.01
+PASS CaptainCook4D FPR RF_History 0.01
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_History 0.02
+PASS CaptainCook4D FPR RF_History 0.02
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_History 0.05
+PASS CaptainCook4D FPR RF_History 0.05
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_Wait 0.01
+PASS CaptainCook4D FPR RF_Wait 0.01
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_Wait 0.02
+PASS CaptainCook4D FPR RF_Wait 0.02
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RF_Wait 0.05
+PASS CaptainCook4D FPR RF_Wait 0.05
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RandomForest 0.01
+PASS CaptainCook4D FPR RandomForest 0.01
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RandomForest 0.02
+PASS CaptainCook4D FPR RandomForest 0.02
+PASS CaptainCook4D 2% false positives RandomForest
+PASS CaptainCook4D 2% true positives RandomForest
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall RandomForest 0.05
+PASS CaptainCook4D FPR RandomForest 0.05
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall TaskHistory 0.01
+PASS CaptainCook4D FPR TaskHistory 0.01
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall TaskHistory 0.02
+PASS CaptainCook4D FPR TaskHistory 0.02
+PASS CaptainCook4D positive count
+PASS CaptainCook4D negative count
+PASS CaptainCook4D recall TaskHistory 0.05
+PASS CaptainCook4D FPR TaskHistory 0.05
+PASS CaptainCook4D shared timely case
+PASS CaptainCook4D distinct timely cases
+PASS Revised KTA files
+PASS Revised KTA label rows
+PASS Revised KTA time columns
+PASS Revised KTA device columns
+PASS Original KTA stove span
+PASS Original KTA fridge span
+All aggregate checks passed.

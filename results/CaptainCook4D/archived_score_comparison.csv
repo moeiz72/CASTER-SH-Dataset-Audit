@@ -1,0 +1,7 @@
+model,comparison,rows,max_absolute_difference,fraction_within_1e_8
+RandomForest,E8C archived scores,28371,8.326672684688674e-17,1.0
+RF_Dynamic,E8D archived scores,28371,5.551115123125783e-17,1.0
+RF_Full,E8D archived scores,28371,8.326672684688674e-17,1.0
+RF_History,E8D archived scores,28371,5.551115123125783e-17,1.0
+RF_Wait,E8D archived scores,28371,8.326672684688674e-17,1.0
+TaskHistory,E8D archived scores,28371,0.0,1.0

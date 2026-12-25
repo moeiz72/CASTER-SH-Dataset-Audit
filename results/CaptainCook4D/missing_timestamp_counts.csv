@@ -1,0 +1,3 @@
+timestamp_status,tag_occurrences,step_rows,recordings,known_persons,rows_unknown_person
+timed_step_interval,4,4,4,3,0
+untimed_skip_sentinel,281,281,136,8,38

@@ -1,0 +1,5 @@
+error_type,published_rows,unique_code_links,accepted_distinct_events,accepted_fraction,unmatched,ambiguous
+omission,71,5,5,0.07042253521126761,65,1
+inefficient-action,125,18,18,0.144,106,0
+irrelevant-action,9,2,2,0.2222222222222222,7,0
+substitution,7,0,0,0.0,7,0

@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Please cite the version associated with the manuscript."
+title: "CASTER-SH: Comparative Ground-Truth Audit of Public Activity Datasets"
+authors:
+  - family-names: Miraoui
+    given-names: Moeiz
+    affiliation: Arab Open University, Riyadh, Saudi Arabia
+version: "1.0.0-rc3"
+type: software
+keywords:
+  - Smart homes
+  - Forgotten tasks
+  - Public activity datasets
+  - Reproducibility
+  - Ground-truth audit

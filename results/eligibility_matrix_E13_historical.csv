@@ -1,0 +1,9 @@
+Requirement,CASAS,Orange4Home,CaptainCook4D,KTA revised,KTA original
+G1 Explicit task obligation,Partial scripted activity,Partial device/activity context,Partial recipe graph,Not established in inspected labels,Partial protocol-based obligations
+G2 Chronological task observation,Partial marker linkage,Partial reconstructed device state,Oracle step annotations,Absent from inspected label files,Timestamped semantic actions
+G3 Independently adjudicated operational omission reference,Not established; 5 linked omission markers,Not established,Not established; 164 graph proxies,Not established,Not established; 2 post hoc milestone candidates
+G4 Causal observation and censoring,Partial 3 linked markers with 60 s prior coverage,Partial 77 left-censored episodes,Partial 124 ambiguous and 34 censored risk episodes,Not assessable from inspected labels,Retrospective landmark coverage; no raw sensor verification
+G5 Grouped sample support,Only 3 participants with linked 60 s omission markers,One occupant,8 participant IDs with metadata conflicts,Subject filenames only in inspected labels,12 paired participant IDs; one positive per device
+G6 Prospective forecasting evaluation,Contemporaneous marker only,Retrospective persistence only,Oracle procedural proxy replay; not deployment,Not established,No prediction fitted
+C Independently adjudicated cognitive forgetting,Not established,Not established,Not established,Not established,Not established
+D Independently specified safety deadline,Not established,Not established,Not established,Not established,Not established

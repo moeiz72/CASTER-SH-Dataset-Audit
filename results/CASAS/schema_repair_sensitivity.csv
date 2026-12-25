@@ -1,0 +1,3 @@
+mode,test_files,supported_files,unique_raw_marker_links,aggregate_unique_links,accepted_omission_markers,accepted_without_repaired_header,eligible_60s_marker_windows,verified_forgetting_onsets
+primary,490,138,705,25,5,2,3,0
+sensitivity,490,489,705,25,5,2,3,0

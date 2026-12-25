@@ -1,0 +1,13 @@
+rule,horizon_s,positive,negative
+stove_first_serving_pour,1,1,0
+stove_first_serving_pour,5,1,0
+stove_first_serving_pour,15,1,1
+stove_first_serving_pour,30,1,1
+stove_first_serving_pour,60,1,15
+stove_first_serving_pour,120,1,17
+fridge_departure,1,1,16
+fridge_departure,5,0,4
+fridge_departure,15,0,0
+fridge_departure,30,0,0
+fridge_departure,60,0,0
+fridge_departure,120,0,0

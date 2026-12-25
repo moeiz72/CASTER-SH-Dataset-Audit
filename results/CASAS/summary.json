@@ -1,0 +1,11 @@
+{
+  "scope": "Reanalysis of archived predictions and linkage tables, not raw-data rerun or model refitting",
+  "old_unique": 36,
+  "code_unique": 705,
+  "additional_unique": 669,
+  "exact_timestamp_agreement": 36,
+  "ambiguity": 18,
+  "verified_forgetting_onsets": 0,
+  "cluster_bootstrap": "5000 paired participant draws, fixed thresholds and predictions; percentile intervals; AP weighted by participant multiplicity",
+  "limitations": "Event labels indicate published errors of any type, not confirmed forgetting; source-file counts are not verified session counts; no lead time or hazard deadline demonstrated. No guaranteed population FPR."
+}

@@ -1,0 +1,35 @@
+{
+  "E3B_archive_sha256": "271b2c6482b98c6d55ddcae79488c4ca6fd38288dcd1f4495403bb23abd239e6",
+  "source_Orange4Home_sha256": "e37c1d78b6623358196f618355c73685e63794da5f340029f4eaac980a7a10a9",
+  "E3B_activity_intervals": 493,
+  "E3B_primary_episodes_all_tasks": 345,
+  "primary_fragmentation": {
+    "threshold_raw": "100.0",
+    "gap_policy_seconds": "360",
+    "primary": 1,
+    "pulse_count": 202,
+    "strict_unique": 202,
+    "overlap_only": 0,
+    "ambiguous": 0,
+    "unmatched": 0,
+    "all_cooking_activities": 19,
+    "activities_with_strict_pulses": 19,
+    "days_with_strict_pulses": 19,
+    "pulses_per_nonempty_activity": 10.631578947368421,
+    "median_pulses_per_nonempty_activity": 11,
+    "min_pulses_per_nonempty_activity": 1,
+    "max_pulses_per_nonempty_activity": 23,
+    "activity_groups_with_multiple_pulses": 17
+  },
+  "primary_duration_comparison": {
+    "median_annotated_cooking_duration_seconds": 584.0,
+    "median_sum_conditional_lower_seconds": 477.0,
+    "median_sum_conditional_upper_seconds": 512.0,
+    "median_first_active_to_last_end_span_seconds": 524.0,
+    "median_last_observed_end_to_activity_stop_seconds": 41.0
+  },
+  "median_completed_pulse_seconds": 16.0,
+  "recorded_days": 20,
+  "min_independent_negatives_zero_fp_95pct_upper_at_1pct": 299,
+  "caveat": "Cluster counts are not estimated effective sample size, no independence established. No verified forgetting, deadlines, prediction, or clinical generalization."
+}
