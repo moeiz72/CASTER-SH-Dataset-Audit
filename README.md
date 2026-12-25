@@ -4,7 +4,7 @@
 
 **Author:** Moeiz Miraoui, Arab Open University, Riyadh, Saudi Arabia
 
-**Status:** v1.0.0-rc3 — private release candidate for author review. Not a public release; no DOI assigned.
+**Status:** v1.0.0 — prepared for versioned release and author approval. DOI pending.
 
 This package supports a release-level audit of CASAS, Orange4Home, CaptainCook4D, and two Rostock KTA releases. It distinguishes device noncompletion, operational procedural omission, cognitive forgetting, and safety-deadline prediction. The recovered marker and graph references are proxies, not independently verified cognitive forgetting onsets. The CASAS benchmark is contemporaneous error-marker classification; the CaptainCook4D benchmark is exploratory oracle-action proxy prediction.
 
@@ -34,10 +34,10 @@ No original dataset archives, EAF files, videos, sensor streams, raw timelines, 
 
 ## Reproducibility limitations
 
-The two early CASAS notebooks (23A and 23D) were recovered from distinct original saved Library records in rc2. Their intermediate outputs remain private. The current candidate includes all previously identified notebooks, supports aggregate verification and documents the original execution workflows; a clean end-to-end rerun from raw files is not yet verified. Some notebooks require byte-identical archived intermediate ZIPs; reproducibility of regeneration across runtime versions or ZIP creation dates is not assumed. We have retained their strict original checksum checks. The E9 and E13 scripts and historical eligibility matrix are legacy context only, not sources of final CaptainCook4D or revised KTA performance claims.
+The two early CASAS notebooks (23A and 23D) were recovered from distinct original saved Library records in rc2. Their intermediate outputs remain private. This version includes all previously identified notebooks, supports aggregate verification and documents the original execution workflows; a clean end-to-end rerun from raw files is not yet verified. Some notebooks require byte-identical archived intermediate ZIPs; reproducibility of regeneration across runtime versions or ZIP creation dates is not assumed. We have retained their strict original checksum checks. The E9 and E13 scripts and historical eligibility matrix are legacy context only, not sources of final CaptainCook4D or revised KTA performance claims.
 
 ## Rights and permission
 
 The author has chosen an all-rights-reserved policy for original author-owned materials. Permission for reuse, modification, or redistribution may be requested from the corresponding author. See [LICENSE](LICENSE). Public access for scholarly inspection is intended after author review; it is not an open-source grant. Applicable law and platform terms remain unaffected. Third-party materials retain their original terms.
 
-No external repository or DOI has been created yet. Before publishing, confirm ownership and third-party redistribution conditions. Deposit manually on Zenodo using the custom rights notice in the [release checklist](docs/RELEASE_CHECKLIST.md); do not accept the default CC BY license or enable an unverified automated deposition.
+Repository: https://github.com/moeiz72/CASTER-SH-Dataset-Audit. The version-specific DOI remains pending. Before publishing the versioned release or deposit, confirm ownership and third-party redistribution conditions. Deposit manually on Zenodo using the custom rights notice in the [release checklist](docs/RELEASE_CHECKLIST.md); do not accept the default CC BY license or enable an unverified automated deposition.
