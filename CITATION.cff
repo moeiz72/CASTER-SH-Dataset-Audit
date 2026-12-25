@@ -5,7 +5,7 @@ authors:
   - family-names: Miraoui
     given-names: Moeiz
     affiliation: Arab Open University, Riyadh, Saudi Arabia
-version: "1.0.0-rc3"
+version: "1.0.0"
 type: software
 keywords:
   - Smart homes
@@ -13,3 +13,4 @@ keywords:
   - Public activity datasets
   - Reproducibility
   - Ground-truth audit
+repository-code: "https://github.com/moeiz72/CASTER-SH-Dataset-Audit"
